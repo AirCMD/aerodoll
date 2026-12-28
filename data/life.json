@@ -1,0 +1,194 @@
+{
+  "presence": {
+    "enabled": true,
+    "schedules": {
+      "airi": [
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          18,
+          23
+        ]
+      ],
+      "mio": [
+        [
+          11,
+          15
+        ],
+        [
+          20,
+          3
+        ]
+      ],
+      "noa": [
+        [
+          8,
+          13
+        ],
+        [
+          15,
+          21
+        ]
+      ]
+    },
+    "archivedLastSeen": "2018-04-17T21:14:00+03:00"
+  },
+  "archivedDoll": {
+    "id": "ema",
+    "firstName": "Ema",
+    "lastName": "Aozora",
+    "nickname": "ema.archive",
+    "status": "offline",
+    "statusText": "Останнє з’єднання давно втрачено.",
+    "bio": "Профіль залишився у мережі після старої міграції. Ніхто не пам’ятає, коли Ema пішла.",
+    "location": "Old Archive",
+    "birthday": "17 квітня",
+    "avatar": "",
+    "cover": "",
+    "theme": "violet",
+    "friends": [
+      "airi"
+    ]
+  },
+  "ghost": {
+    "id": "unknown",
+    "firstName": "Unknown",
+    "lastName": "Signal",
+    "nickname": "unknown.000",
+    "status": "offline",
+    "statusText": "Джерело не ідентифіковано.",
+    "bio": "Профіль не внесено до каталогу. Дані відновлено частково.",
+    "avatar": "",
+    "cover": "",
+    "theme": "violet",
+    "friends": []
+  },
+  "autoInteractions": {
+    "enabled": true,
+    "comments": [
+      "Я щойно побачила цей фрагмент у стрічці. 💙",
+      "Цікаво, як це місце виглядає вночі.",
+      "Збережу це у своїх спогадах.",
+      "Схоже на маленький сон.",
+      "Цей допис залишив у мене дивне відчуття.",
+      "Тут так тихо... наче мережа на хвилину зупинилася."
+    ],
+    "maxComments": 1,
+    "maxReactions": 6
+  },
+  "dailyStories": [
+    {
+      "author": "airi",
+      "hour": 8,
+      "text": "Ранкова чашка та блакитне небо. 🫧",
+      "image": "",
+      "placeholder": "lagoon"
+    },
+    {
+      "author": "mio",
+      "hour": 20,
+      "text": "Сьогодні слухаю нічну мережу.",
+      "image": "",
+      "placeholder": "night"
+    },
+    {
+      "author": "noa",
+      "hour": 12,
+      "text": "Маленький сад із моїх снів. ✨",
+      "image": "",
+      "placeholder": "garden"
+    }
+  ],
+  "events": [
+    {
+      "id": "airi-birthday",
+      "date": "03-21",
+      "type": "birthday",
+      "author": "airi",
+      "title": "День народження Airi"
+    },
+    {
+      "id": "mio-birthday",
+      "date": "11-09",
+      "type": "birthday",
+      "author": "mio",
+      "title": "День народження Mio"
+    },
+    {
+      "id": "noa-birthday",
+      "date": "07-14",
+      "type": "birthday",
+      "author": "noa",
+      "title": "День народження Noa"
+    },
+    {
+      "id": "ema-birthday",
+      "date": "04-17",
+      "type": "birthday",
+      "author": "ema",
+      "title": "День народження Ema"
+    },
+    {
+      "id": "network-day",
+      "date": "12-25",
+      "type": "anniversary",
+      "title": "Річниця запуску AERODOLL",
+      "since": 2026
+    },
+    {
+      "id": "first-signal",
+      "date": "12-27",
+      "type": "anniversary",
+      "title": "Річниця першого сигналу",
+      "since": 2026
+    }
+  ],
+  "anomalies": {
+    "enabled": true,
+    "slotMinutes": 30,
+    "chance": 0.035,
+    "glitchChance": 0.17,
+    "resurfacedPost": {
+      "id": "lost-memory-000",
+      "author": "ema",
+      "date": "2018-04-17T21:14:00+03:00",
+      "text": "Я залишила тут двері. Якщо колись їх знайдете, не хвилюйтеся: мережа пам’ятає мене.",
+      "images": [
+        {
+          "url": "",
+          "alt": "Втрачений спогад",
+          "caption": "lost_memory_000.png",
+          "placeholder": "night"
+        }
+      ],
+      "tags": [
+        "recovered",
+        "archive"
+      ],
+      "likes": 1,
+      "comments": []
+    },
+    "futurePost": {
+      "id": "future-packet-000",
+      "author": "unknown",
+      "offsetHours": 38,
+      "text": "Ви читаєте цей запис раніше, ніж він мав бути створений. О 00:00 мережа згадає щось старе.",
+      "images": [],
+      "tags": [
+        "future",
+        "signal"
+      ],
+      "likes": 0,
+      "comments": []
+    },
+    "ghostComment": "Цей профіль не існує у каталозі. І все ж я тут.",
+    "nightComment": "Ти бачиш цей коментар, тому що зараз ніч. Вранці він зникне.",
+    "returnText": "З’єднання відновлено. Я не впевнена, скільки часу минуло."
+  }
+}
