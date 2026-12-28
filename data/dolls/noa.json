@@ -11,5 +11,9 @@
   "avatar": "",
   "cover": "",
   "theme": "mint",
-  "friends": ["airi", "mio"]
+  "friends": [
+    "airi",
+    "mio"
+  ],
+  "lore": "lore/noa.json"
 }
