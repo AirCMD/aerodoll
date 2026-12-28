@@ -1,0 +1,15 @@
+{
+  "id": "mio",
+  "firstName": "Mio",
+  "lastName": "Kurose",
+  "nickname": "mio.null",
+  "status": "away",
+  "statusText": "Не турбувати: дефрагментація думок",
+  "bio": "Архівую дивні сигнали, нічні міста й маленькі речі, які здаються живими.",
+  "location": "Sector 07",
+  "birthday": "9 листопада",
+  "avatar": "",
+  "cover": "",
+  "theme": "violet",
+  "friends": ["airi", "noa"]
+}
