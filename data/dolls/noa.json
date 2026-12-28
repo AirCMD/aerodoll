@@ -1,0 +1,15 @@
+{
+  "id": "noa",
+  "firstName": "Noa",
+  "lastName": "Hoshino",
+  "nickname": "noa.zip",
+  "status": "online",
+  "statusText": "У пошуках нового неба",
+  "bio": "Малюю місця, яких не існує. Якщо знайдеш мій файл уві сні — відкрий.",
+  "location": "Cloud Garden",
+  "birthday": "14 липня",
+  "avatar": "",
+  "cover": "",
+  "theme": "mint",
+  "friends": ["airi", "mio"]
+}
