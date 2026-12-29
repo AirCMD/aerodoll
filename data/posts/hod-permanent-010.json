@@ -1,0 +1,36 @@
+{
+  "id": "hod-permanent-010",
+  "author": "hod",
+  "date": "2026-12-27T23:30:00+00:00",
+  "text": "Зустрів сьогодні Ciel та Labi. Схоже, хлопці десь загубили свою подружку Zizi.",
+  "images": [],
+  "tags": [],
+  "likes": 0,
+  "fixedComments": true,
+  "comments": [
+    {
+      "id": "hod-permanent-010-c1",
+      "author": "labi",
+      "text": "Вона не річ, щоб її загубити.",
+      "date": "2026-12-27T23:42:00+00:00"
+    },
+    {
+      "id": "hod-permanent-010-c2",
+      "author": "zizi",
+      "text": "А чому мене не покликали?",
+      "date": "2026-12-27T23:47:00+00:00"
+    },
+    {
+      "id": "hod-permanent-010-c3",
+      "author": "ciel",
+      "text": "Ми просто випадково зустрілися.",
+      "date": "2026-12-27T23:52:00+00:00"
+    },
+    {
+      "id": "hod-permanent-010-c4",
+      "author": "hod",
+      "text": "Ось і знайшлася.",
+      "date": "2026-12-27T23:57:00+00:00"
+    }
+  ]
+}
