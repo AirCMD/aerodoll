@@ -853,5 +853,265 @@
         "delayMinutes": 12
       }
     ]
+  },
+  {
+    "id": "hod-glitch-01",
+    "author": "hod",
+    "mode": "glitch",
+    "weekday": 0,
+    "start": "23:00",
+    "durationMinutes": 35,
+    "text": "Я притиснув її до свого тіла досить міцно, але не так, щоб їй було погано. Ще трішки і ми разом з нею лежали на ліжку... Вона заснула.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "І ти теж заснув?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Ні. Деякий час просто лежав поруч.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Зрозуміло.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-glitch-02",
+    "author": "hod",
+    "mode": "glitch",
+    "weekday": 2,
+    "start": "22:10",
+    "durationMinutes": 30,
+    "text": "Мені кортіло торкнутися до її шиї, відчути смак поту. Але цього не трапилося. Я був ніби дурний вампір, при тому що я всього навсього звичайний хлопець.",
+    "comments": [
+      {
+        "author": "dragon",
+        "text": "Дивний спосіб описати почуття.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Мабуть, тому я й не сказав цього їй.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "dragon",
+        "text": "І правильно.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-glitch-03",
+    "author": "hod",
+    "mode": "glitch",
+    "weekday": 4,
+    "start": "21:40",
+    "durationMinutes": 35,
+    "text": "Не цікавлять юні дівчата. В них немає тієї нотки, яка нагадує оре. Ця нотка є лише у жінках мого віку.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Ти маєш на увазі зрілість?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Приблизно так. Важливо, щоб ми розуміли одне одного.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Ясно.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-glitch-04",
+    "author": "hod",
+    "mode": "glitch",
+    "weekday": 6,
+    "start": "22:30",
+    "durationMinutes": 40,
+    "text": "Сьогодні я знайшов портал і тимчасово побував у іншому світі. Гуляв з місцевими жінками, шукав любов у їхніх очах.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Це знову сон?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Сьогодні ти надто певний, що знаєш відповідь.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Тоді залишу це запитання відкритим.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-glitch-05",
+    "author": "hod",
+    "mode": "glitch",
+    "weekday": 3,
+    "start": "22:40",
+    "durationMinutes": 35,
+    "text": "Зустрів сьогодні Labi, який ховав від усіх якусь річ у сумці. Він мене не помітив. Я просунув руку в пакет, а там був журнал 18+ з дівками. Labi той ще збоченець!",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "Ти серйозно лазив у моїй сумці?!",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Потрібно було переконатися, що там не секретний документ.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "labi",
+        "text": "Мені взагалі байдуже, що ти там собі переконував. Більше не лізь!",
+        "delayMinutes": 9
+      },
+      {
+        "author": "hod",
+        "text": "Домовилися.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "hod-both-01",
+    "author": "hod",
+    "mode": "both",
+    "weekday": 1,
+    "start": "01:10",
+    "durationMinutes": 30,
+    "text": "Прокинувся від дивних звуків. Відбій. Це звуки із моїх снів.",
+    "comments": [
+      {
+        "author": "hod",
+        "text": "Сходив перевірити. У кімнаті тихо.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Можна спати далі.",
+        "delayMinutes": 6
+      }
+    ]
+  },
+  {
+    "id": "hod-both-02",
+    "author": "hod",
+    "mode": "both",
+    "weekday": 5,
+    "start": "21:30",
+    "durationMinutes": 25,
+    "text": "Дуже невчасно закінчився туалетний папір...",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "Це крик про допомогу?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Це повідомлення про надзвичайну ситуацію.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "labi",
+        "text": "Добре, більше не питаю.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-both-03",
+    "author": "hod",
+    "mode": "both",
+    "weekday": 0,
+    "start": "15:30",
+    "durationMinutes": 40,
+    "text": "Хочеться просто впасти обличчям в м’яку подушечку.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Справи закінчив?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Ще ні. Саме тому й хочеться.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Тримайся.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-both-04",
+    "author": "hod",
+    "mode": "both",
+    "weekday": 4,
+    "start": "15:10",
+    "durationMinutes": 45,
+    "text": "Приніс на роботу ковдру та подушку.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Для перерви?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Для тих коротких митей, коли робота робить вигляд, що мене не існує.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Тепер все зрозуміло.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "hod-both-05",
+    "author": "hod",
+    "mode": "both",
+    "weekday": 6,
+    "start": "21:05",
+    "durationMinutes": 45,
+    "text": "Дивлюся стрім.",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "А що дивишся?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "hod",
+        "text": "Просто ввімкнув щось на фоні.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "labi",
+        "text": "Тоді скинь, що там за стрім.",
+        "delayMinutes": 9
+      }
+    ]
   }
 ]
