@@ -3,7 +3,7 @@
   const root = new URL('../', document.currentScript.src);
   window.__AERO_ROOT__ = root.href;
   const words = {hah:0,haha:1,hahah:2,hahahah:3};
-  fetch(new URL('assets/haha.txt?v=0.4.2', root),{cache:'no-cache'}).then(response => {
+  fetch(new URL('assets/haha.txt?v=0.4.1', root)).then(response => {
     if (!response.ok) throw Error('Network');
     return response.text();
   }).then(text => {
@@ -25,11 +25,6 @@
     script.onerror=()=>{URL.revokeObjectURL(blob);showError();};
     document.head.append(script);
   }).catch(showError);
-  function showError(){
-    document.getElementById('app').textContent='AERODOLL // Не вдалося завантажити мережу. Відкрийте сайт через GitHub Pages або локальний HTTP-сервер.';
-  }
-})();
-
   function showError(){
     document.getElementById('app').textContent='AERODOLL // Не вдалося завантажити мережу. Відкрийте сайт через GitHub Pages або локальний HTTP-сервер.';
   }
