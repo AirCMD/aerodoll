@@ -1,0 +1,20 @@
+{
+  "diary": [
+    {
+      "id": "signal-blue-echo",
+      "date": "2026-12-27T13:55:54.437082+00:00",
+      "title": "Невідомий фрагмент",
+      "text": "Залишу це тут: BLUE-21.",
+      "mood": "⌁"
+    }
+  ],
+  "memories": [],
+  "relationships": [],
+  "room": {
+    "title": "Особиста кімната",
+    "description": "Деталі ще не збережено.",
+    "background": "",
+    "style": "pink",
+    "objects": []
+  }
+}
