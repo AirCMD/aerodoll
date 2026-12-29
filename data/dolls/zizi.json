@@ -1,0 +1,23 @@
+{
+  "id": "zizi",
+  "firstName": "Zizi",
+  "lastName": "Meow3",
+  "nickname": "zizi.meow3",
+  "gender": "female",
+  "status": "online",
+  "statusText": "привііт :3",
+  "bio": "Тут усе потроху, без певного порядку.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEjj8j91XsD_ZhqJQlNk8q_kmGh-YZcj2ciLTZXukuX9-9jiQemhCCbcVP9z6V8eLYTmQM8pjY2Exu2XtiS8P5ANEUz-FeWevZQZTaSGdzGyba84unpKzgB62nKOzRdX-tpYAxdO-ywwX_a0uaJtjJtxScT3yYIxZRWaht4nD_srOdoCto-qA9RRej9DcR69",
+  "cover": "",
+  "theme": "mint",
+  "friends": [
+    "ciel",
+    "cheshire",
+    "dragon",
+    "hod",
+    "labi"
+  ],
+  "lore": "lore/zizi.json"
+}
