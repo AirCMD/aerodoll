@@ -153,7 +153,34 @@
       "placeholder": "lagoon"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "doll": "ciel",
+      "type": "warm",
+      "label": "Висока симпатія",
+      "sympathy": 95
+    },
+    {
+      "doll": "cheshire",
+      "type": "friend",
+      "label": "Найкраща подружка"
+    },
+    {
+      "doll": "dragon",
+      "type": "neutral",
+      "label": "Френдзона"
+    },
+    {
+      "doll": "hod",
+      "type": "complex",
+      "label": "Невизначена симпатія"
+    },
+    {
+      "doll": "labi",
+      "type": "complex",
+      "label": "Джерело роздратування"
+    }
+  ],
   "room": {
     "title": "Особиста кімната",
     "description": "Деталі ще не збережено.",
