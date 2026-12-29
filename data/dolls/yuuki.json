@@ -1,0 +1,22 @@
+{
+  "id": "yuuki",
+  "firstName": "Yuuki",
+  "lastName": "Snow",
+  "nickname": "yuuki.snow",
+  "gender": "female",
+  "status": "online",
+  "statusText": "⋆",
+  "bio": "У тиші деякі речі звучать чіткіше.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEijD_xUwfNNempYO_fUl7QjxJHoY9Z5mvf3YJzbDVwFojGNcwuEQx12_kFgo5iBAQcGXfjEQN7sdUrh0jwSkZsaxac1i-ojnulRArNC8RMK1MDymg39I0r4Sq5qb5tWeTVtIVJ4IJbZNnwk_lhktmryDr0pz7m60KDFU3yrlACUzC9MkRY2-MI-wQeetbK2",
+  "cover": "",
+  "theme": "ice",
+  "friends": [
+    "sunset",
+    "beiray",
+    "sera",
+    "labi"
+  ],
+  "lore": "lore/yuuki.json"
+}
