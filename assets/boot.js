@@ -3,7 +3,7 @@
   const root = new URL('../', document.currentScript.src);
   window.__AERO_ROOT__ = root.href;
   const words = {hah:0,haha:1,hahah:2,hahahah:3};
-  fetch(new URL('assets/haha.txt', root)).then(response => {
+  fetch(new URL('assets/haha.txt?v=0.4.1', root)).then(response => {
     if (!response.ok) throw Error('Network');
     return response.text();
   }).then(text => {
