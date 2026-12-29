@@ -1,0 +1,25 @@
+{
+  "id": "fragment-sunset-001",
+  "author": "sunset",
+  "date": "2026-12-28T07:55:54.437082+00:00",
+  "text": "Молочний чи темний? 🍫",
+  "images": [],
+  "tags": [
+    "chocolate"
+  ],
+  "likes": 0,
+  "comments": [
+    {
+      "id": "fragment-sunset-001-c0",
+      "author": "yuuki",
+      "date": "2026-12-28T08:03:54.437082+00:00",
+      "text": "Темний."
+    },
+    {
+      "id": "fragment-sunset-001-c1",
+      "author": "beiray",
+      "date": "2026-12-28T08:08:54.437082+00:00",
+      "text": "а білий?"
+    }
+  ]
+}
