@@ -1,0 +1,22 @@
+{
+  "id": "beiray",
+  "firstName": "Beiray",
+  "lastName": "Cat",
+  "nickname": "beiray.cat",
+  "gender": "male",
+  "status": "online",
+  "statusText": "˗ˋˏ ♡ ˎˊ˗",
+  "bio": "Маленькі радощі мають значення.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEh03HHLYl_BGUqiZddnD-qlUlybXZUXwgy2VYHqGrrdwdEbBy0cpXyW21O3oQFVrlnuqj5QAG8ZKr0fgqZP9bkEIgjLpuMK3ewuTOTjznlrDYLoFiPksBvDGnnVBAh12bQkuJr4ao2AhRiw2RQklqWw8A1RO5kAe2dn3G54upW_Njz5k-HF92OJfbC8jsgm",
+  "cover": "",
+  "theme": "pink",
+  "friends": [
+    "labi",
+    "sunset",
+    "yuuki",
+    "sera"
+  ],
+  "lore": "lore/beiray.json"
+}
