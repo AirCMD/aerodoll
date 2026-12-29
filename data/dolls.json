@@ -1,1 +1,13 @@
-["dolls/airi.json", "dolls/mio.json", "dolls/noa.json"]
+[
+  "dolls/labi.json",
+  "dolls/ciel.json",
+  "dolls/beiray.json",
+  "dolls/dragon.json",
+  "dolls/azure.json",
+  "dolls/hod.json",
+  "dolls/sera.json",
+  "dolls/zizi.json",
+  "dolls/cheshire.json",
+  "dolls/sunset.json",
+  "dolls/yuuki.json"
+]
