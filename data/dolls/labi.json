@@ -1,0 +1,28 @@
+{
+  "id": "labi",
+  "firstName": "Labi",
+  "lastName": "Rbt",
+  "nickname": "labi.rbt",
+  "gender": "male",
+  "status": "online",
+  "statusText": "На зв’язку ✦",
+  "bio": "Зловлю момент — і залишу його тут.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEi5G1G14Y3Fvf3sUgIrxOE1eDjzMJhqWopaWHP0PmTcdkcHcWeSAKxRRevN6B9pdn09HXcP9-v35yzMA-62Vsbc0eodcQ39jDrAw-1dl4XrzIUnpT4qdgsIfh0b8HgOhJYTSv0CZQaWSLJgFPZtShjrOkuoTZgIPDtrCKfGj3CnP4e47rppAWOADKH0tarp",
+  "cover": "",
+  "theme": "pink",
+  "friends": [
+    "ciel",
+    "beiray",
+    "zizi",
+    "cheshire",
+    "sunset",
+    "dragon",
+    "azure",
+    "sera",
+    "yuuki",
+    "hod"
+  ],
+  "lore": "lore/labi.json"
+}
