@@ -3,7 +3,13 @@
   "author": "hod",
   "date": "2026-12-27T23:30:00+00:00",
   "text": "Зустрів сьогодні Ciel та Labi. Схоже, хлопці десь загубили свою подружку Zizi.",
-  "images": [],
+  "images": [
+        {
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEhr2cdaNZ-K8Sko0xWQ5re0oshiH2qtJFiWXlhhayOlExSI0AFWCXdqyWYiI0iO9idtqdyAR8ILlVAZ5rMlhdVCxi06Iy8R1dwNPka263pDVJthBl94hNZXfxlNziHYAAdafrbeAxsmN-45wIFj6FhVmThxi83xflmaw9XlAsfWSUuCnU-t4tlyrbyihGZD",
+      "alt": "Вечір в хату!",
+      "caption": "Вечір в хату!"
+    }
+  ],
   "tags": [],
   "likes": 0,
   "fixedComments": true,
