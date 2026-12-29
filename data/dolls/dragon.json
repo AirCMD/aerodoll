@@ -1,0 +1,25 @@
+{
+  "id": "dragon",
+  "firstName": "Dragon",
+  "lastName": "Tattoo",
+  "nickname": "dragon.tattoo",
+  "gender": "male",
+  "status": "online",
+  "statusText": "…",
+  "bio": "Іноді краще нічого не пояснювати.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEjmOAhGQGqepytRvMpHidWPxBz-HkwYygyFyY47kE5Ad_KzidHE0BvKaipa4EXOvoH36fYFWy8s3n7tXo8UDXKC7F0YkbBto9DLQwMra6p9Ce75AzoGLVqldN2E7ckcSvO6JvfJ1mTaqEkAuDCp0TTP7endSU31V_W9RN10RGCDgDnRy5EAHbCtk7i1XEyf",
+  "cover": "",
+  "theme": "violet",
+  "friends": [
+    "azure",
+    "ciel",
+    "labi",
+    "zizi",
+    "cheshire",
+    "sera",
+    "hod"
+  ],
+  "lore": "lore/dragon.json"
+}
