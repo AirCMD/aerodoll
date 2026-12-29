@@ -1,0 +1,25 @@
+{
+  "id": "sera",
+  "firstName": "Sera",
+  "lastName": "Love",
+  "nickname": "sera.love",
+  "gender": "female",
+  "status": "online",
+  "statusText": "До зустрічі ♡",
+  "bio": "Можливо, найцікавіше ще попереду.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEjrSsxCr3BXBxe6pRhFa8sA-JuLK0KsoII4vxuyY67p6NrSpEMZnMe5arrs77PXRqaQ_lL9-IAtSXugjcG4Fzw9o6GiguHUJRRnM07pnaeMwoPUCgb9RMPAlCLDy3RGxm1hlgZotlSo6D0QjDDIWrK8vNbfLYpdbvev6k2reXkCs1DR5a5G1EijCkTOXFgL",
+  "cover": "",
+  "theme": "rose",
+  "friends": [
+    "hod",
+    "beiray",
+    "yuuki",
+    "sunset",
+    "labi",
+    "ciel",
+    "dragon"
+  ],
+  "lore": "lore/sera.json"
+}
