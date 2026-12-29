@@ -1,0 +1,22 @@
+{
+  "id": "sunset",
+  "firstName": "Sunset",
+  "lastName": "Shine",
+  "nickname": "sunset.shine",
+  "gender": "female",
+  "status": "online",
+  "statusText": "☀",
+  "bio": "Десь між світлом і тишею.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEja8U-1jrGFdWXLK9oO4JhUyPtQxL5ETPdomEmeVtkph2SUrXRZQcbpd88ilDRwRqggbHia7WsLfFvqQ1AVf9f7sbiNw1W5Mnf17cc-zxcPjqbssviCttIOZCEt6uhVXyjtuDenwhYSbEtW2pO00K1jPPLhDzNa65iedE-KdKvhEuvGN5GsF9T99TSGMrBI",
+  "cover": "",
+  "theme": "peach",
+  "friends": [
+    "yuuki",
+    "beiray",
+    "labi",
+    "sera"
+  ],
+  "lore": "lore/sunset.json"
+}
