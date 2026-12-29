@@ -1,0 +1,23 @@
+{
+  "id": "cheshire",
+  "firstName": "Purple",
+  "lastName": "Cheshire",
+  "nickname": "purple.cheshire",
+  "gender": "female",
+  "status": "online",
+  "statusText": "на іншій хвилі",
+  "bio": "Кілька слів між рядками.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEg6tfhoq5KuJq5t6w6UrgU-0p46bEXHNWfeVmlMopdsnXnLV-2IeMIBaXatekz0r2zhbyZQ4RIs8LQvKSf-bnjwsqZwyREjjkrtBU27Y3TPpsNUIBf-wNhk8R_WqgdsnfFxTFlGBAuj0Fgzm7t8cRlNMNQuhZutggAvqi-46VmofOxM2KrYQoWVrUNFfITu",
+  "cover": "",
+  "theme": "violet",
+  "friends": [
+    "zizi",
+    "labi",
+    "dragon",
+    "ciel",
+    "hod"
+  ],
+  "lore": "lore/cheshire.json"
+}
