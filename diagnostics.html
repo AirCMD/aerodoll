@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AERODOLL · Перевірка даних</title>
+<style>
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#18476a;background:#e0f8ff}*{box-sizing:border-box}body{margin:0;padding:24px 12px;background:linear-gradient(135deg,#efffff,#bce7f4);min-height:100vh}main{max-width:920px;margin:auto;background:#ffffffd9;border:1px solid #8dcce1;border-radius:14px;padding:20px;box-shadow:0 6px 24px #15587822}h1{margin:0 0 8px;font-size:24px}p{line-height:1.55}button,a{font:inherit;color:#075d8d}button{border:1px solid #75bad4;background:linear-gradient(#fff,#c4edfa);border-radius:6px;padding:8px 12px;cursor:pointer}button:disabled{opacity:.6}.status{padding:12px;border-radius:8px;background:#eef9ff;font-weight:600;overflow-wrap:anywhere}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;border-bottom:1px solid #d3ebf5;padding:10px;vertical-align:top;overflow-wrap:anywhere}th{background:#dff2ff}td:first-child{font-family:monospace;min-width:150px}.ok{color:#1f754b}.bad{color:#a22d36;background:#fff0f1}code{overflow-wrap:anywhere}details{margin-top:14px}
+</style>
+</head>
+<body><main>
+<h1>Перевірка даних AERODOLL</h1>
+<p>Ця сторінка лише читає JSON-файли сайту й не змінює їх. Помилки відображаються з точними назвами файлів і причинами.</p>
+<button id="run" type="button">Перевірити ще раз</button> · <a href="./index.html">До стрічки</a>
+<p id="summary" class="status" role="status">Починаю перевірку…</p>
+<section id="problems" hidden><h2>Проблемні файли</h2><div class="table-wrap"><table><thead><tr><th>Файл</th><th>HTTP</th><th>Причина</th></tr></thead><tbody id="errors"></tbody></table></div></section>
+<details id="all"><summary>Усі перевірені файли</summary><div class="table-wrap"><table><thead><tr><th>Файл</th><th>HTTP</th><th>Результат</th></tr></thead><tbody id="results"></tbody></table></div></details>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const isId=v=>/^[a-z0-9_-]+$/i.test(v??'');
+function temporaryError(p,authors){
+ if(!p||typeof p!=='object')return 'запис не є об’єктом';
+ if(!isId(p.id))return 'відсутній або некоректний id';
+ if(!authors.has(p.author))return 'невідомий автор: '+String(p.author??'відсутній');
+ if(!['glitch','both'].includes(p.mode))return 'mode має бути glitch або both';
+ if(!Number.isInteger(p.weekday)||p.weekday<0||p.weekday>6)return 'weekday має бути цілим числом від 0 до 6';
+ if(typeof p.start!=='string'||!/^([01]\d|2[0-3]):[0-5]\d$/.test(p.start))return 'start має бути ГГ:ХХ';
+ if(typeof p.text!=='string'||!p.text.trim())return 'порожній текст';
+ const [h,m]=p.start.split(':').map(Number),duration=p.durationMinutes;
+ if(!Number.isInteger(duration)||duration<1)return 'durationMinutes має бути додатним цілим числом';
+ if(h*60+m+duration>1440)return 'допис триває за межами доби';
+ if(!Array.isArray(p.comments))return 'comments має бути масивом';
+ for(let i=0;i<p.comments.length;i++){const c=p.comments[i],prefix='коментар №'+(i+1)+': ';
+  if(!c||!authors.has(c.author))return prefix+'відсутній або невідомий автор '+String(c?.author??'');
+  if(typeof c.text!=='string'||!c.text.trim())return prefix+'порожній текст';
+  if(!Number.isInteger(c.delayMinutes)||c.delayMinutes<0||c.delayMinutes>=duration)return prefix+'некоректний delayMinutes';
+  if(i&&c.delayMinutes<p.comments[i-1].delayMinutes)return prefix+'неправильний порядок delayMinutes';
+ }return '';
+}
+function validateTemporary(v,authors){
+ if(!Array.isArray(v))return 'очікується масив дописів';
+ const ids=new Set(),issues=[];
+ for(let i=0;i<v.length;i++){const p=v[i],prefix='Запис №'+(i+1)+(p?.id?' ('+p.id+')':'')+': ',e=temporaryError(p,authors);
+  if(e)issues.push(prefix+e);
+  if(p?.id&&ids.has(p.id))issues.push(prefix+'повторюється id');
+  if(p?.id)ids.add(p.id);
+ }return issues.join('; ');
+}
+function addRow(tbody,file,status,message,failed){
+ const row=document.createElement('tr');row.className=failed?'bad':'ok';
+ for(const value of [file,status,message]){const td=document.createElement('td');td.textContent=value;row.append(td)}
+ tbody.append(row);
+}
+async function run(){
+ $('run').disabled=true;$('errors').textContent='';$('results').textContent='';$('summary').textContent='Перевірка…';$('problems').hidden=true;
+ const entries=[];
+ async function check(path,validate=()=> ''){
+  const file='data/'+path;let status='—',value=null,problem='';
+  try{
+   const response=await fetch(new URL(file,location.href),{cache:'no-store'});status=String(response.status);
+   if(!response.ok)throw Error('HTTP '+response.status+' '+response.statusText);
+   try{value=await response.json()}catch(e){throw Error('Не вдалося прочитати JSON: '+e.message)}
+   const reason=validate(value);if(reason)throw Error(reason);
+  }catch(e){problem=e.message||String(e);value=null}
+  entries.push({file,status,problem});
+  $('summary').textContent='Перевірено файлів: '+entries.length;
+  return value;
+ }
+ const manifest=v=>!Array.isArray(v)||v.some(x=>typeof x!=='string'||!x.trim())?'очікується масив шляхів до JSON':'';
+ try{
+  const [dm,pm]=await Promise.all([check('dolls.json',manifest),check('posts.json',manifest)]);
+  const [ds]=await Promise.all([
+   Promise.all((dm||[]).map(f=>check(f,v=>!v||!isId(v.id)?'некоректний або відсутній id профілю':''))),
+   Promise.all((pm||[]).map(f=>check(f,v=>!v||!isId(v.id)||!isId(v.author)?'некоректний або відсутній id / author допису':'')))
+  ]);
+  const dolls=ds.filter(Boolean),authors=new Set(dolls.map(d=>d.id));
+  await Promise.all([
+   ...dolls.filter(d=>typeof d.lore==='string'&&/^lore\/[a-z0-9_-]+\.json$/i.test(d.lore)).map(d=>check(d.lore)),
+   check('world.json'),check('life.json'),check('stories.json'),
+   check('dialogues.json'),check('temporary-posts.json',v=>validateTemporary(v,authors))
+  ]);
+  entries.sort((a,b)=>a.file.localeCompare(b.file));
+  const bad=entries.filter(r=>r.problem);
+  entries.forEach(r=>addRow($('results'),r.file,r.status,r.problem||'OK',!!r.problem));
+  bad.forEach(r=>addRow($('errors'),r.file,r.status,r.problem,true));
+  $('problems').hidden=!bad.length;
+  $('summary').textContent=bad.length?'Знайдено проблемних файлів: '+bad.length+' із '+entries.length+'.':'Усі '+entries.length+' перевірених файлів доступні та пройшли перевірку.';
+ }catch(e){$('summary').textContent='Помилка перевірки: '+e.message}
+ finally{$('run').disabled=false}
+}
+$('run').addEventListener('click',run);run();
+</script>
+</body>
+</html>
