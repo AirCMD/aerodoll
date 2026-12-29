@@ -1,0 +1,25 @@
+{
+  "id": "ciel",
+  "firstName": "Ciel",
+  "lastName": "Pc",
+  "nickname": "ciel.pc",
+  "gender": "male",
+  "status": "online",
+  "statusText": "processing…",
+  "bio": "Зберігаю те, що може знадобитися згодом.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEguiH7C8hozoo4_4CbAvqTmQnSwQWmCm2qjQv1BlGCaOpnKZIVuXVryzNgd4bWXjn6l-5NI8BUfv5l-9cZGzwjsq9YO4KSXxgWJTq2KR3ZzuKoVRN5DevMpfX_yXIaQWp_duU3jl3OLf4mFX1zMix8rW1DDKiag6O1vLeUHJoj0xhrCcpwOnyas3UshzPzL",
+  "cover": "",
+  "theme": "aqua",
+  "friends": [
+    "labi",
+    "zizi",
+    "dragon",
+    "azure",
+    "cheshire",
+    "hod",
+    "sera"
+  ],
+  "lore": "lore/ciel.json"
+}
