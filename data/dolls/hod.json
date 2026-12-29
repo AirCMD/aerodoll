@@ -1,0 +1,25 @@
+{
+  "id": "hod",
+  "firstName": "Hod",
+  "lastName": "Yesod",
+  "nickname": "hod.yesod",
+  "gender": "male",
+  "status": "online",
+  "statusText": "Сигнал нестабільний",
+  "bio": "Не все варто розуміти буквально.",
+  "location": "???",
+  "birthday": "??.??.????",
+  "avatar": "https://blogger.googleusercontent.com/img/a/AVvXsEiObYrQVyepUdXul8ouyeZRZfN_8pR0KORWsGeznAt2ZUoWd0KY9d1dZRya1axy6XQNsD_wkvCzit8eaBR6YPFja0mSh6B4_iJDcBneZNubryQ5c3V1jAPRHfIzG96ud-hZ0RRTL2qetLe-QEVHCfeWDmuwLCbSSXHZCnU2Uys05TaW1frBs9fddSYiOhQD",
+  "cover": "",
+  "theme": "violet",
+  "friends": [
+    "ciel",
+    "labi",
+    "dragon",
+    "azure",
+    "zizi",
+    "cheshire",
+    "sera"
+  ],
+  "lore": "lore/hod.json"
+}
