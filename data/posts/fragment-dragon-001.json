@@ -1,0 +1,25 @@
+{
+  "id": "fragment-dragon-001",
+  "author": "dragon",
+  "date": "2026-12-27T19:55:54.437082+00:00",
+  "text": "Зайшов ненадовго.",
+  "images": [],
+  "tags": [
+    "notes"
+  ],
+  "likes": 0,
+  "comments": [
+    {
+      "id": "fragment-dragon-001-c0",
+      "author": "azure",
+      "date": "2026-12-27T20:03:54.437082+00:00",
+      "text": "+"
+    },
+    {
+      "id": "fragment-dragon-001-c1",
+      "author": "cheshire",
+      "date": "2026-12-27T20:08:54.437082+00:00",
+      "text": "привіт :)"
+    }
+  ]
+}
