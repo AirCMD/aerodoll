@@ -1,0 +1,1613 @@
+{
+  "voices": {
+    "labi": {
+      "contacts": {
+        "ciel": 9,
+        "beiray": 3,
+        "zizi": 3,
+        "cheshire": 4,
+        "sunset": 4,
+        "dragon": 2,
+        "azure": 1,
+        "sera": 2,
+        "yuuki": 1,
+        "hod": 0.2
+      },
+      "comments": [
+        "а це вже цікаво 😌",
+        "ну ти даєш",
+        "а мені подобається ♡",
+        "хах, точно?",
+        "пісню під це вже маю"
+      ],
+      "posts": [
+        "З телефона все виглядає трохи красивіше.",
+        "хто вибирає наступну пісню? 🎤",
+        "щось смачне і весь світ почекає ♡"
+      ]
+    },
+    "ciel": {
+      "contacts": {
+        "labi": 9,
+        "zizi": 6,
+        "dragon": 4,
+        "azure": 3,
+        "cheshire": 2,
+        "hod": 3,
+        "sera": 1
+      },
+      "comments": [
+        "Цікаво. Треба буде глянути.",
+        "Є сенс.",
+        "Можливо.",
+        "О, це я бачив.",
+        "Збережу на потім."
+      ],
+      "posts": [
+        "Знайшов ще один спосіб освіжити старе залізо.",
+        "Нарешті все запустилося.",
+        "Не очікував, що цей серіал затягне."
+      ]
+    },
+    "beiray": {
+      "contacts": {
+        "labi": 3,
+        "sunset": 8,
+        "yuuki": 7,
+        "sera": 4
+      },
+      "comments": [
+        "вааа ♡",
+        "таке миле!!",
+        "можна мені теж?",
+        "мені подобається :з"
+      ],
+      "posts": [
+        "рожеве морозиво!!",
+        "маленька перерва на щось солодке ♡",
+        "якщо воно полуничне, я за"
+      ]
+    },
+    "dragon": {
+      "contacts": {
+        "azure": 8,
+        "ciel": 4,
+        "labi": 3,
+        "zizi": 2,
+        "cheshire": 3,
+        "sera": 1,
+        "hod": 0.25
+      },
+      "comments": [
+        "Непогано.",
+        "Оце так.",
+        "Хм.",
+        "Зрозумів.",
+        "Можна."
+      ],
+      "posts": [
+        "Повернуся трохи пізніше.",
+        "Не загубився. Просто мало пишу.",
+        "Тихий вечір."
+      ]
+    },
+    "azure": {
+      "contacts": {
+        "dragon": 9,
+        "ciel": 2,
+        "labi": 1,
+        "hod": 1
+      },
+      "comments": [
+        "+",
+        "норм",
+        "бачив",
+        "ок"
+      ],
+      "posts": [
+        "Витратив усе. Випало не те.",
+        "Нарешті щось рідкісне.",
+        "Ще один рол і досить. Мабуть."
+      ]
+    },
+    "hod": {
+      "contacts": {
+        "ciel": 7,
+        "labi": 5,
+        "dragon": 5,
+        "azure": 4,
+        "zizi": 2,
+        "cheshire": 2,
+        "sera": 3
+      },
+      "comments": [
+        "А ти впевнений, що це відбулося?",
+        "Занотував. Для сну.",
+        "Це вже підозріло.",
+        "Цікава версія подій.",
+        "Продовжуй, я записую."
+      ],
+      "posts": [
+        "Сьогодні бачив уві сні порожній вокзал. Поїзд приїхав без вагонів.",
+        "Уві сні я позичив тишу. Тепер вимагають повернути.",
+        "Хлопці, питання: хто залишив у моєму сні власний пароль від Wi-Fi?"
+      ]
+    },
+    "sera": {
+      "contacts": {
+        "hod": 4,
+        "beiray": 6,
+        "yuuki": 1,
+        "sunset": 1,
+        "ciel": 0.6,
+        "labi": 0.6,
+        "dragon": 0.6
+      },
+      "comments": [
+        "Як цікаво ♡",
+        "Можливо, якось іншим разом.",
+        "Яке миле.",
+        "Гарно."
+      ],
+      "posts": [
+        "Не все варто показувати відразу.",
+        "Вечір виявився приємнішим, ніж я думала.",
+        "Деякі зустрічі запам’ятовуються без фото."
+      ]
+    },
+    "zizi": {
+      "contacts": {
+        "ciel": 10,
+        "cheshire": 9,
+        "dragon": 3,
+        "hod": 2,
+        "labi": 0.5
+      },
+      "comments": [
+        "ооо :3",
+        "а чому мені не показав?",
+        "серйозно??",
+        "потім напиши мені!"
+      ],
+      "posts": [
+        "я йшла за одним, а знайшла зовсім інше :3",
+        "нарешті знайшла той смак!!",
+        "чекаю продовження серіалу. не спойлеріть"
+      ]
+    },
+    "cheshire": {
+      "contacts": {
+        "zizi": 9,
+        "labi": 5,
+        "dragon": 5,
+        "ciel": 2,
+        "hod": 2
+      },
+      "comments": [
+        "м-м, розумію.",
+        "це чомусь відгукнулося…",
+        "іноді буває так само.",
+        "приємно читати ♡"
+      ],
+      "posts": [
+        "сьогодні хочеться просто побути в тиші.",
+        "Чому так легко стерти повідомлення, а думку — ні?",
+        "купила щось смачне, щоб підняти собі настрій."
+      ]
+    },
+    "sunset": {
+      "contacts": {
+        "yuuki": 9,
+        "beiray": 7,
+        "labi": 5,
+        "sera": 1
+      },
+      "comments": [
+        "так тепло ☀",
+        "мені подобається!",
+        "гарного вечора!",
+        "♡"
+      ],
+      "posts": [
+        "Шоколад знову зник швидше, ніж планувала 🍫",
+        "Маленька солодка перерва.",
+        "Залишу трохи на потім."
+      ]
+    },
+    "yuuki": {
+      "contacts": {
+        "sunset": 9,
+        "beiray": 7,
+        "sera": 1,
+        "labi": 0.5
+      },
+      "comments": [
+        "Спокійно.",
+        "Краще не поспішати.",
+        "Нехай так.",
+        "Мені досить тиші."
+      ],
+      "posts": [
+        "Сніг стирає зайві сліди.",
+        "Холодне повітря. Нарешті.",
+        "Дистанція теж має свою красу."
+      ]
+    }
+  },
+  "threads": [
+    {
+      "id": "labi-ciel",
+      "members": [
+        "labi",
+        "ciel"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "ти живий?"
+          },
+          {
+            "author": "ciel",
+            "text": "Так. Розбираюся з ноутом."
+          },
+          {
+            "author": "labi",
+            "text": "а караоке само себе співатиме?"
+          },
+          {
+            "author": "ciel",
+            "text": "Без мене воно точно впорається."
+          },
+          {
+            "author": "labi",
+            "text": "зрадник 😌"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "слухай, з телефона можна той серіал дивитися?"
+          },
+          {
+            "author": "ciel",
+            "text": "Можна. Не питай, як я його дістав."
+          },
+          {
+            "author": "labi",
+            "text": "ок, кинь мені потім"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-beiray",
+      "members": [
+        "labi",
+        "beiray"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "що там у тебе?"
+          },
+          {
+            "author": "beiray",
+            "text": "купив рожеві тістечка!!"
+          },
+          {
+            "author": "labi",
+            "text": "одне залиш?"
+          },
+          {
+            "author": "beiray",
+            "text": "може ♡"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "ти вдома?"
+          },
+          {
+            "author": "beiray",
+            "text": "ще ні, з Sunset"
+          },
+          {
+            "author": "labi",
+            "text": "добре, напишеш"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-zizi",
+      "members": [
+        "labi",
+        "zizi"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "знову Ciel зайнятий?"
+          },
+          {
+            "author": "zizi",
+            "text": "а тобі що?"
+          },
+          {
+            "author": "labi",
+            "text": "просто спитав 😌"
+          },
+          {
+            "author": "zizi",
+            "text": "ну то не починай"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "що за серіал?"
+          },
+          {
+            "author": "zizi",
+            "text": "не скажу"
+          },
+          {
+            "author": "labi",
+            "text": "ой, секрети секрети"
+          },
+          {
+            "author": "zizi",
+            "text": "не смішно"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-cheshire",
+      "members": [
+        "labi",
+        "cheshire"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "під цю пісню сьогодні весь вечір"
+          },
+          {
+            "author": "cheshire",
+            "text": "я теж її слухаю іноді"
+          },
+          {
+            "author": "labi",
+            "text": "ага? тоді маєш хороший смак"
+          },
+          {
+            "author": "cheshire",
+            "text": "хаха, дякую ♡"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "закинув би ще трек, але він трохи дивний"
+          },
+          {
+            "author": "cheshire",
+            "text": "тим краще :)"
+          },
+          {
+            "author": "labi",
+            "text": "тримай."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-sunset",
+      "members": [
+        "labi",
+        "sunset"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "ця мелодія тобі сподобалася б"
+          },
+          {
+            "author": "sunset",
+            "text": "скинь!"
+          },
+          {
+            "author": "labi",
+            "text": "лови ♡"
+          },
+          {
+            "author": "sunset",
+            "text": "дякую… слухаю вже"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "що робиш?"
+          },
+          {
+            "author": "sunset",
+            "text": "шоколад і музика ☀"
+          },
+          {
+            "author": "labi",
+            "text": "найкращий план на вечір"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-yuuki",
+      "members": [
+        "labi",
+        "yuuki"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "дивись який гарний рожевий"
+          },
+          {
+            "author": "yuuki",
+            "text": "Занадто теплий."
+          },
+          {
+            "author": "labi",
+            "text": "а ти знову про холод"
+          },
+          {
+            "author": "yuuki",
+            "text": "Мені так спокійніше."
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "тобі зовсім не подобається літо?"
+          },
+          {
+            "author": "yuuki",
+            "text": "Не настільки, щоб про нього сперечатися."
+          },
+          {
+            "author": "labi",
+            "text": "добре-добре."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ciel-zizi",
+      "members": [
+        "ciel",
+        "zizi"
+      ],
+      "variants": [
+        [
+          {
+            "author": "zizi",
+            "text": "ти вже додивився без мене??"
+          },
+          {
+            "author": "ciel",
+            "text": "Ні, поставив на паузу."
+          },
+          {
+            "author": "zizi",
+            "text": "а чому не написав :("
+          },
+          {
+            "author": "ciel",
+            "text": "Вибач, відволікся. Давай продовжимо разом."
+          },
+          {
+            "author": "zizi",
+            "text": "ну добре :3"
+          }
+        ],
+        [
+          {
+            "author": "zizi",
+            "text": "можна до тебе?"
+          },
+          {
+            "author": "ciel",
+            "text": "Так. Тільки спочатку закінчу одну справу."
+          },
+          {
+            "author": "zizi",
+            "text": "чекаюю"
+          },
+          {
+            "author": "ciel",
+            "text": "Готово. Що дивимось?"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ciel-dragon",
+      "members": [
+        "ciel",
+        "dragon"
+      ],
+      "variants": [
+        [
+          {
+            "author": "ciel",
+            "text": "Знайшов дещо цікаве."
+          },
+          {
+            "author": "dragon",
+            "text": "Що там?"
+          },
+          {
+            "author": "ciel",
+            "text": "Старий ноут. Поки не вмикав."
+          },
+          {
+            "author": "dragon",
+            "text": "Покажеш, коли запустиш."
+          }
+        ],
+        [
+          {
+            "author": "ciel",
+            "text": "Будеш ввечері?"
+          },
+          {
+            "author": "dragon",
+            "text": "Може."
+          },
+          {
+            "author": "ciel",
+            "text": "Azure теж може зайти."
+          },
+          {
+            "author": "dragon",
+            "text": "Тоді зайду."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ciel-azure",
+      "members": [
+        "ciel",
+        "azure"
+      ],
+      "variants": [
+        [
+          {
+            "author": "ciel",
+            "text": "Бачив оновлення?"
+          },
+          {
+            "author": "azure",
+            "text": "ага"
+          },
+          {
+            "author": "ciel",
+            "text": "І як?"
+          },
+          {
+            "author": "azure",
+            "text": "не дуже пощастило"
+          },
+          {
+            "author": "ciel",
+            "text": "Зрозумів."
+          }
+        ],
+        [
+          {
+            "author": "ciel",
+            "text": "Є час?"
+          },
+          {
+            "author": "azure",
+            "text": "пізніше"
+          },
+          {
+            "author": "ciel",
+            "text": "Добре."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ciel-hod",
+      "members": [
+        "ciel",
+        "hod"
+      ],
+      "variants": [
+        [
+          {
+            "author": "ciel",
+            "text": "Ти вчора справді це мав на увазі?"
+          },
+          {
+            "author": "hod",
+            "text": "А що саме ти почув?"
+          },
+          {
+            "author": "ciel",
+            "text": "От тому я й питаю."
+          },
+          {
+            "author": "hod",
+            "text": "Тоді поки не поспішай з відповіддю."
+          }
+        ],
+        [
+          {
+            "author": "ciel",
+            "text": "Можна спитати одну річ?"
+          },
+          {
+            "author": "hod",
+            "text": "Можна навіть дві."
+          },
+          {
+            "author": "ciel",
+            "text": "Серйозно."
+          },
+          {
+            "author": "hod",
+            "text": "Я теж. Мабуть."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ciel-sera",
+      "members": [
+        "ciel",
+        "sera"
+      ],
+      "variants": [
+        [
+          {
+            "author": "ciel",
+            "text": "Як вечір?"
+          },
+          {
+            "author": "sera",
+            "text": "Дякую, чудово. А твій?"
+          },
+          {
+            "author": "ciel",
+            "text": "Непогано."
+          },
+          {
+            "author": "sera",
+            "text": "Рада за тебе."
+          }
+        ],
+        [
+          {
+            "author": "ciel",
+            "text": "Ти бачила цей фільм?"
+          },
+          {
+            "author": "sera",
+            "text": "Можливо. Не пам’ятаю."
+          },
+          {
+            "author": "ciel",
+            "text": "Там цікавий сюжет."
+          },
+          {
+            "author": "sera",
+            "text": "Колись гляну."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dragon-azure",
+      "members": [
+        "dragon",
+        "azure"
+      ],
+      "variants": [
+        [
+          {
+            "author": "dragon",
+            "text": "Що випало?"
+          },
+          {
+            "author": "azure",
+            "text": "нічого цікавого"
+          },
+          {
+            "author": "dragon",
+            "text": "Знову?"
+          },
+          {
+            "author": "azure",
+            "text": "ага"
+          },
+          {
+            "author": "dragon",
+            "text": "Наступного разу."
+          }
+        ],
+        [
+          {
+            "author": "dragon",
+            "text": "Зайдеш?"
+          },
+          {
+            "author": "azure",
+            "text": "може через годину"
+          },
+          {
+            "author": "dragon",
+            "text": "Ок."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dragon-zizi",
+      "members": [
+        "dragon",
+        "zizi"
+      ],
+      "variants": [
+        [
+          {
+            "author": "zizi",
+            "text": "привііт, бачила твоє повідомлення"
+          },
+          {
+            "author": "dragon",
+            "text": "Привіт."
+          },
+          {
+            "author": "zizi",
+            "text": "як ти?"
+          },
+          {
+            "author": "dragon",
+            "text": "Нормально. А ти?"
+          },
+          {
+            "author": "zizi",
+            "text": "та нічого :3"
+          }
+        ],
+        [
+          {
+            "author": "dragon",
+            "text": "Ти вже подивилася?"
+          },
+          {
+            "author": "zizi",
+            "text": "ще ні"
+          },
+          {
+            "author": "dragon",
+            "text": "Добре. Не буду спойлерити."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dragon-cheshire",
+      "members": [
+        "dragon",
+        "cheshire"
+      ],
+      "variants": [
+        [
+          {
+            "author": "dragon",
+            "text": "Ти як?"
+          },
+          {
+            "author": "cheshire",
+            "text": "все нормально… просто задумалась"
+          },
+          {
+            "author": "dragon",
+            "text": "Зрозумів."
+          },
+          {
+            "author": "cheshire",
+            "text": "дякую, що спитав"
+          }
+        ],
+        [
+          {
+            "author": "dragon",
+            "text": "Бачив твій допис."
+          },
+          {
+            "author": "cheshire",
+            "text": "і що думаєш?"
+          },
+          {
+            "author": "dragon",
+            "text": "Гарно написано."
+          },
+          {
+            "author": "cheshire",
+            "text": "приємно чути ♡"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "zizi-cheshire",
+      "members": [
+        "zizi",
+        "cheshire"
+      ],
+      "variants": [
+        [
+          {
+            "author": "zizi",
+            "text": "він сьогодні реально поставив серіал на паузу для мене :3"
+          },
+          {
+            "author": "cheshire",
+            "text": "ну от бачиш ♡"
+          },
+          {
+            "author": "zizi",
+            "text": "а як думаєш, він з кимось зустрічається?"
+          },
+          {
+            "author": "cheshire",
+            "text": "не вгадуй за нього, краще спитай колись"
+          }
+        ],
+        [
+          {
+            "author": "zizi",
+            "text": "бачила що Hod написав?"
+          },
+          {
+            "author": "cheshire",
+            "text": "ага… нічого не зрозуміла"
+          },
+          {
+            "author": "zizi",
+            "text": "він завжди такий??"
+          },
+          {
+            "author": "cheshire",
+            "text": "можливо, просто жартує"
+          }
+        ],
+        [
+          {
+            "author": "zizi",
+            "text": "чому всі так дивляться на Sera?"
+          },
+          {
+            "author": "cheshire",
+            "text": "не знаю. не бери це так близько."
+          },
+          {
+            "author": "zizi",
+            "text": "та я просто питаю…"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "zizi-hod",
+      "members": [
+        "zizi",
+        "hod"
+      ],
+      "variants": [
+        [
+          {
+            "author": "zizi",
+            "text": "а це правда про сон?"
+          },
+          {
+            "author": "hod",
+            "text": "А є спосіб перевірити?"
+          },
+          {
+            "author": "zizi",
+            "text": "не знаю… ти ж там був"
+          },
+          {
+            "author": "hod",
+            "text": "Можливо, це був не мій сон."
+          }
+        ],
+        [
+          {
+            "author": "zizi",
+            "text": "привіт :3"
+          },
+          {
+            "author": "hod",
+            "text": "Вітаю."
+          },
+          {
+            "author": "zizi",
+            "text": "що робиш?"
+          },
+          {
+            "author": "hod",
+            "text": "Спілкуюся з хлопцями. Гарного вечора."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "hod-dragon",
+      "members": [
+        "hod",
+        "dragon"
+      ],
+      "variants": [
+        [
+          {
+            "author": "hod",
+            "text": "Ти куди зник?"
+          },
+          {
+            "author": "dragon",
+            "text": "Та нікуди."
+          },
+          {
+            "author": "hod",
+            "text": "Я вже думав, що ти переїхав у мій сон."
+          },
+          {
+            "author": "dragon",
+            "text": "Не починай."
+          }
+        ],
+        [
+          {
+            "author": "hod",
+            "text": "Передай Azure, що я знаю."
+          },
+          {
+            "author": "dragon",
+            "text": "Що знаєш?"
+          },
+          {
+            "author": "hod",
+            "text": "От саме."
+          },
+          {
+            "author": "dragon",
+            "text": "…"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "hod-labi",
+      "members": [
+        "hod",
+        "labi"
+      ],
+      "variants": [
+        [
+          {
+            "author": "hod",
+            "text": "Я чув, ти співав."
+          },
+          {
+            "author": "labi",
+            "text": "хто тобі сказав??"
+          },
+          {
+            "author": "hod",
+            "text": "Стіни мають вуха."
+          },
+          {
+            "author": "labi",
+            "text": "мені треба йти"
+          }
+        ],
+        [
+          {
+            "author": "hod",
+            "text": "Коли наступний концерт?"
+          },
+          {
+            "author": "labi",
+            "text": "не буде"
+          },
+          {
+            "author": "hod",
+            "text": "Шкода. Я вже роздав квитки."
+          },
+          {
+            "author": "labi",
+            "text": "ти серйозно?"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "hod-azure",
+      "members": [
+        "hod",
+        "azure"
+      ],
+      "variants": [
+        [
+          {
+            "author": "hod",
+            "text": "Пропав із мережі?"
+          },
+          {
+            "author": "azure",
+            "text": "тут"
+          },
+          {
+            "author": "hod",
+            "text": "Отже, ще один міф розвіяно."
+          },
+          {
+            "author": "azure",
+            "text": "…"
+          }
+        ],
+        [
+          {
+            "author": "hod",
+            "text": "Маєш що показати?"
+          },
+          {
+            "author": "azure",
+            "text": "потім"
+          },
+          {
+            "author": "hod",
+            "text": "Я запам’ятав це «потім»."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sera-hod",
+      "members": [
+        "sera",
+        "hod"
+      ],
+      "variants": [
+        [
+          {
+            "author": "sera",
+            "text": "У тебе завжди такі дивні історії?"
+          },
+          {
+            "author": "hod",
+            "text": "Лише коли їх слухають."
+          },
+          {
+            "author": "sera",
+            "text": "І хто ж слухає?"
+          },
+          {
+            "author": "hod",
+            "text": "Той, кому пощастило."
+          }
+        ],
+        [
+          {
+            "author": "sera",
+            "text": "Як ти?"
+          },
+          {
+            "author": "hod",
+            "text": "Поки що тут."
+          },
+          {
+            "author": "sera",
+            "text": "Загадково, як завжди."
+          },
+          {
+            "author": "hod",
+            "text": "А інакше було б нудно."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sera-beiray",
+      "members": [
+        "sera",
+        "beiray"
+      ],
+      "variants": [
+        [
+          {
+            "author": "sera",
+            "text": "Яке миле фото! ♡"
+          },
+          {
+            "author": "beiray",
+            "text": "дякуюю :з"
+          },
+          {
+            "author": "sera",
+            "text": "Тобі дуже личить."
+          },
+          {
+            "author": "beiray",
+            "text": "♡♡♡"
+          }
+        ],
+        [
+          {
+            "author": "sera",
+            "text": "Що сьогодні смачненького?"
+          },
+          {
+            "author": "beiray",
+            "text": "полуничне!!"
+          },
+          {
+            "author": "sera",
+            "text": "Так і знала."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sunset-yuuki",
+      "members": [
+        "sunset",
+        "yuuki"
+      ],
+      "variants": [
+        [
+          {
+            "author": "sunset",
+            "text": "Хочеш шоколаду?"
+          },
+          {
+            "author": "yuuki",
+            "text": "Якщо темний."
+          },
+          {
+            "author": "sunset",
+            "text": "Залишу тобі."
+          },
+          {
+            "author": "yuuki",
+            "text": "Дякую."
+          }
+        ],
+        [
+          {
+            "author": "sunset",
+            "text": "Сьогодні так затишно."
+          },
+          {
+            "author": "yuuki",
+            "text": "За вікном іній."
+          },
+          {
+            "author": "sunset",
+            "text": "Тобі точно подобається."
+          },
+          {
+            "author": "yuuki",
+            "text": "Так."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sunset-beiray",
+      "members": [
+        "sunset",
+        "beiray"
+      ],
+      "variants": [
+        [
+          {
+            "author": "sunset",
+            "text": "Дивись, яка упаковка!"
+          },
+          {
+            "author": "beiray",
+            "text": "вона рожева!! ♡"
+          },
+          {
+            "author": "sunset",
+            "text": "Знала, що тобі сподобається."
+          }
+        ],
+        [
+          {
+            "author": "sunset",
+            "text": "Може солодкого?"
+          },
+          {
+            "author": "beiray",
+            "text": "так!!"
+          },
+          {
+            "author": "sunset",
+            "text": "Тоді обирай."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "yuuki-beiray",
+      "members": [
+        "yuuki",
+        "beiray"
+      ],
+      "variants": [
+        [
+          {
+            "author": "yuuki",
+            "text": "Не забудь, надворі холодно."
+          },
+          {
+            "author": "beiray",
+            "text": "я вже тепло одягнувся :з"
+          },
+          {
+            "author": "yuuki",
+            "text": "Добре."
+          }
+        ],
+        [
+          {
+            "author": "beiray",
+            "text": "дивись, яке морозиво"
+          },
+          {
+            "author": "yuuki",
+            "text": "Колір я помітила."
+          },
+          {
+            "author": "beiray",
+            "text": "хочеш?"
+          },
+          {
+            "author": "yuuki",
+            "text": "Трохи."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sera-sunset",
+      "members": [
+        "sera",
+        "sunset"
+      ],
+      "variants": [
+        [
+          {
+            "author": "sera",
+            "text": "Як справи?"
+          },
+          {
+            "author": "sunset",
+            "text": "Усе добре. Зробила перерву на шоколад."
+          },
+          {
+            "author": "sera",
+            "text": "Гарного вечора."
+          },
+          {
+            "author": "sunset",
+            "text": "І тобі ♡"
+          }
+        ],
+        [
+          {
+            "author": "sera",
+            "text": "Сьогодні не вийде зустрітися."
+          },
+          {
+            "author": "sunset",
+            "text": "Нічого, іншим разом."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "sera-yuuki",
+      "members": [
+        "sera",
+        "yuuki"
+      ],
+      "variants": [
+        [
+          {
+            "author": "sera",
+            "text": "Як тобі цей вечір?"
+          },
+          {
+            "author": "yuuki",
+            "text": "Тихий."
+          },
+          {
+            "author": "sera",
+            "text": "Іноді це саме те, що потрібно."
+          },
+          {
+            "author": "yuuki",
+            "text": "Згодна."
+          }
+        ],
+        [
+          {
+            "author": "sera",
+            "text": "Не хочеш кудись?"
+          },
+          {
+            "author": "yuuki",
+            "text": "Сьогодні залишуся вдома."
+          },
+          {
+            "author": "sera",
+            "text": "Добре."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-sera",
+      "members": [
+        "labi",
+        "sera"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "тобі скинути пісню?"
+          },
+          {
+            "author": "sera",
+            "text": "Дякую, можливо потім."
+          },
+          {
+            "author": "labi",
+            "text": "як скажеш ♡"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "гарного вечора!"
+          },
+          {
+            "author": "sera",
+            "text": "Дякую. І тобі."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "hod-cheshire",
+      "members": [
+        "hod",
+        "cheshire"
+      ],
+      "variants": [
+        [
+          {
+            "author": "hod",
+            "text": "Ти колись бачила сон, у якому все було навпаки?"
+          },
+          {
+            "author": "cheshire",
+            "text": "можливо… а чому?"
+          },
+          {
+            "author": "hod",
+            "text": "Хочу знати, чи там теж іде дощ."
+          },
+          {
+            "author": "cheshire",
+            "text": "дивне питання."
+          }
+        ],
+        [
+          {
+            "author": "hod",
+            "text": "Бачив твої слова."
+          },
+          {
+            "author": "cheshire",
+            "text": "не думала, що хтось прочитає."
+          },
+          {
+            "author": "hod",
+            "text": "Іноді читають уважніше, ніж здається."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ciel-cheshire",
+      "members": [
+        "ciel",
+        "cheshire"
+      ],
+      "variants": [
+        [
+          {
+            "author": "ciel",
+            "text": "Ти вже дивилася цей серіал?"
+          },
+          {
+            "author": "cheshire",
+            "text": "почала, але ще не закінчила"
+          },
+          {
+            "author": "ciel",
+            "text": "Тоді не буду розповідати."
+          },
+          {
+            "author": "cheshire",
+            "text": "дякую :)"
+          }
+        ],
+        [
+          {
+            "author": "ciel",
+            "text": "Бачив твій допис."
+          },
+          {
+            "author": "cheshire",
+            "text": "о…"
+          },
+          {
+            "author": "ciel",
+            "text": "Сподіваюся, все гаразд."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "dragon-sera",
+      "members": [
+        "dragon",
+        "sera"
+      ],
+      "variants": [
+        [
+          {
+            "author": "dragon",
+            "text": "Привіт. Як справи?"
+          },
+          {
+            "author": "sera",
+            "text": "Чудово, дякую."
+          },
+          {
+            "author": "dragon",
+            "text": "Добре."
+          }
+        ],
+        [
+          {
+            "author": "dragon",
+            "text": "Бачив твій допис."
+          },
+          {
+            "author": "sera",
+            "text": "Приємно. Гарного вечора!"
+          },
+          {
+            "author": "dragon",
+            "text": "І тобі."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-dragon",
+      "members": [
+        "labi",
+        "dragon"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "заходиш сьогодні?"
+          },
+          {
+            "author": "dragon",
+            "text": "Скоріше так."
+          },
+          {
+            "author": "labi",
+            "text": "Ciel теж буде."
+          },
+          {
+            "author": "dragon",
+            "text": "Ок."
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "що слухаєш?"
+          },
+          {
+            "author": "dragon",
+            "text": "Різне."
+          },
+          {
+            "author": "labi",
+            "text": "геніальна відповідь 😌"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "labi-azure",
+      "members": [
+        "labi",
+        "azure"
+      ],
+      "variants": [
+        [
+          {
+            "author": "labi",
+            "text": "випало щось?"
+          },
+          {
+            "author": "azure",
+            "text": "неа"
+          },
+          {
+            "author": "labi",
+            "text": "повезе наступного разу"
+          },
+          {
+            "author": "azure",
+            "text": "угу"
+          }
+        ],
+        [
+          {
+            "author": "labi",
+            "text": "ти онлайн?"
+          },
+          {
+            "author": "azure",
+            "text": "вже ні"
+          },
+          {
+            "author": "labi",
+            "text": "ахах ясно"
+          }
+        ]
+      ]
+    }
+  ]
+}
