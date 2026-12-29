@@ -1,0 +1,857 @@
+[
+  {
+    "id": "zizi-glitch-01",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 1,
+    "start": "22:30",
+    "durationMinutes": 25,
+    "text": "Переїла снеків, газова камера в кімнаті забезпечена.",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "Тепер зрозуміло, чому ти не запрошуєш нас у гості.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Labi, тебе я б і без снеків не запросила.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Відкрий вікно, геніальна моя :з",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-02",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 0,
+    "start": "22:00",
+    "durationMinutes": 30,
+    "text": "Здається ніби Hod міг мене поцілувати.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Міг? А він щось робив чи сказав?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Та ні, просто на мить здалося, що він нахилився ближче.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Тоді, може, тобі справді лише здалося?",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Можливо…",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-03",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 2,
+    "start": "19:30",
+    "durationMinutes": 35,
+    "text": "Мене періодично дратує Cheshire. Її ніби забагато у моєму просторі!",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Ой. Це через те, що я сьогодні так багато тобі писала?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Трохи. Мені іноді хочеться побути самій.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Добре, скажи мені про це наступного разу. Не буду заважати.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Дякую ♡",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-04",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 5,
+    "start": "21:00",
+    "durationMinutes": 35,
+    "text": "Пане Dragon. Я б ніколи власне в житті не стала з вами зустрічатися. Я вже не кажу про вашого друга Azure.",
+    "comments": [
+      {
+        "author": "dragon",
+        "text": "Я й не пропонував тобі зустрічатися.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "azure",
+        "text": "А я тут взагалі до чого?",
+        "delayMinutes": 6
+      },
+      {
+        "author": "zizi",
+        "text": "Та просто вирішила уточнити, щоб не було непорозумінь.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "dragon",
+        "text": "Зрозуміло. Могла просто не писати про це.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-05",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 4,
+    "start": "19:30",
+    "durationMinutes": 30,
+    "text": "На мою думку, Sera дівчина легкої поведінки.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "А що сталося? Чому ти так вирішила?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Бачу, скільки уваги їй приділяють хлопці.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "sera",
+        "text": "Увага інших не дає тобі підстав розповідати таке про мене.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Ну добре, це лише моя думка.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-06",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 3,
+    "start": "18:10",
+    "durationMinutes": 35,
+    "text": "Labi просто найгірше що могло трапитися із нашим всесвітом. Ніби хтось вирішив пожартувати та створити цього хлопця, який чіплятиметься до моїх улюблених вушок, які я придбала для себе в магазині разом з хвостиком.",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "А я думав, що вони справжні. 😌",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Я купила їх, бо мені подобаються! Не чіпай.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Labi, вона ж просить припинити.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "labi",
+        "text": "Добре-добре, залишу вушка у спокої.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-07",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 6,
+    "start": "22:20",
+    "durationMinutes": 30,
+    "text": "Ciel, поцілуй вже нарешті мене та зізнайся що ми пара.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Zizi, не поспішай. Ми ж не домовлялися, що ми пара.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Але ж ми стільки часу проводимо разом :(",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Мені подобається з тобою спілкуватися, але це не те саме.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "…",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-08",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 0,
+    "start": "19:30",
+    "durationMinutes": 30,
+    "text": "На мою думку, Beiray лізе куди йому взагалі не потрібно лізти. Наприклад, у гості до Ciel.",
+    "comments": [
+      {
+        "author": "beiray",
+        "text": "Я не знав, що ти хотіла бути з ним удвох :з",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Ну тепер знаєш.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Zizi, якщо ми домовилися про зустріч, скажи мені, а не Beiray.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "beiray",
+        "text": "Я не хотів нікого образити.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-09",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 5,
+    "start": "12:00",
+    "durationMinutes": 35,
+    "text": "Пройшлася по магазинам. Нічого нового не завезли. Нудно!",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Навіть у тому магазині, де були крила?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Навіть там. Все те саме, що минулого разу.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Тоді наступного разу зазирнемо кудись іще.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-glitch-10",
+    "author": "zizi",
+    "mode": "glitch",
+    "weekday": 1,
+    "start": "18:30",
+    "durationMinutes": 30,
+    "text": "Бачила Hod та Sera разом. Вони що, зустрічаються?",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Де ти їх бачила?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Просто йшли поруч. Я не чула, про що говорили.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Двоє можуть просто йти поруч. Це ще нічого не означає.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Так, але мені цікаво…",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-01",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 1,
+    "start": "13:10",
+    "durationMinutes": 30,
+    "text": "Тимчасово пишу про це. Мені подобається Ciel. Так, він цього не прочитає коли буде онлайн.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Ти спеціально вибрала час, коли його немає?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Саме так :з",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Тільки потім не забудь, що допис зникне.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-02",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 3,
+    "start": "12:10",
+    "durationMinutes": 30,
+    "text": "Сиджу в туалеті, читаю стрічку соцмереж в телефоні. Чому? Бо я так можу!",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Є речі, які я воліла б не знати.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Тепер ти знаєш :3",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Дякую за надзвичайно важливу інформацію.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-03",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 0,
+    "start": "10:30",
+    "durationMinutes": 55,
+    "text": "Сьогодні вживаю вітамінний чай. Вітамінні фрукти, овочі та ягоди.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Що саме в чаї?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Фруктово-ягідна суміш. Дуже гарно пахне.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Зрозуміло. Смачного!",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-04",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 2,
+    "start": "12:00",
+    "durationMinutes": 45,
+    "text": "Мені хочеться кричати від того наскільки все складно! Невже не можна по нормальній ціні продати блокнотик?",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Ти про той красивий блокнот, який мені показувала?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Так! Це ж просто блокнотик.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Може, знайдемо схожий в іншому магазині.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Треба буде пошукати.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-05",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 4,
+    "start": "16:20",
+    "durationMinutes": 50,
+    "text": "Бігаю по магазинам. Ніде немає акції на мої улюблені снеки. Я відмовляюсь їх купувати за націнку.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "А в магазині, де ми минулого разу їх брали?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Теж без знижки!",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Тоді почекаємо на акцію.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "От! Я не збираюся переплачувати.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-06",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 5,
+    "start": "20:25",
+    "durationMinutes": 25,
+    "text": "Перднула трішки :з",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "Дякую, що повідомила всю мережу.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Завжди будь ласка.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Я зроблю вигляд, що цього не читала.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-07",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 6,
+    "start": "11:00",
+    "durationMinutes": 50,
+    "text": "Сьогодні мені нічого не хочеться.",
+    "comments": [
+      {
+        "author": "zizi",
+        "text": "Навіть виходити кудись.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "cheshire",
+        "text": "Тоді відпочинь. Не обов’язково щось робити щодня.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "zizi",
+        "text": "Напевно, так і зроблю.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-08",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 1,
+    "start": "20:00",
+    "durationMinutes": 45,
+    "text": "Ciel, як ти міг мене проміняти на Labi з іншими хлопцями?(",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Я нікого не проміняв. Просто домовився зустрітися з хлопцями.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "А я думала, що сьогодні будемо разом :(",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Треба було домовитися заздалегідь. Давай оберемо інший вечір.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Добре, але напиши мені потім.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-09",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 0,
+    "start": "17:10",
+    "durationMinutes": 40,
+    "text": "Помила посуд, я молодчинка :3",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Головне, щоб нова гора посуду не виросла через п’ять хвилин.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Одна чашка вже чекає :з",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Ну майже перемога!",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-10",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 2,
+    "start": "17:30",
+    "durationMinutes": 45,
+    "text": "Поприбиралася, помила підлогу та прибрала пил. Тепер спина болить, не можу встати з ліжка.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Ти весь час прибирала без перерви?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Так. Хотіла швидше закінчити.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Тоді відпочинь, ти вже багато зробила.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Зараз тільки полежу.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-11",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 3,
+    "start": "17:00",
+    "durationMinutes": 45,
+    "text": "Купила спеціально для Cheshire її улюблені ласощі :з",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Справді?? Ті самі, що мені подобаються?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Так! Побачила і одразу згадала про тебе.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Дякую ♡ Ти мене розбалувала.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-12",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 5,
+    "start": "21:15",
+    "durationMinutes": 45,
+    "text": "Мені подобається Dragon у якості друга.",
+    "comments": [
+      {
+        "author": "dragon",
+        "text": "Це взаємно. Добре, коли можна просто спілкуватися.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Ось! Без зайвих натяків і дивних питань.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "dragon",
+        "text": "Згоден.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-13",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 4,
+    "start": "10:10",
+    "durationMinutes": 45,
+    "text": "Пішла працювати :з",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Успіхів.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Дякую! Напишу, коли звільнюся.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Добре.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-14",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 0,
+    "start": "21:15",
+    "durationMinutes": 40,
+    "text": "Лише Labi міг написати нісенітниці про мене та Ciel як про закохану пару. Але не написав.",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "То я мав написати чи не мав?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Не мав! Я просто кажу, що від тебе можна всього чекати.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Добре, що ніхто нічого не написав.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "labi",
+        "text": "Ну ось, цього разу я молодець.",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-15",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 5,
+    "start": "13:30",
+    "durationMinutes": 30,
+    "text": "Це була я.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Що саме?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Хто зрозумів, той зрозумів.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Тепер мені ще цікавіше.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-16",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 6,
+    "start": "16:20",
+    "durationMinutes": 45,
+    "text": "Мені набридло сидіти вдома.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Хочеш пройтися по магазинах?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Так! Тільки треба вирішити, куди.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Напишу тобі в чат.",
+        "delayMinutes": 9
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-17",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 6,
+    "start": "21:10",
+    "durationMinutes": 40,
+    "text": "Сьогодні я заховалася під ковдрою, нікуди не хочу, нікого не чекаю.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Добре, не буду відволікати. Якщо щось потрібно — напиши.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Дякую ♡ Просто хочу тиші.",
+        "delayMinutes": 6
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-18",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 2,
+    "start": "21:05",
+    "durationMinutes": 45,
+    "text": "П'ю чай та їм снеки.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Ну все, вечір вдало розпочався.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Саме так :з",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Тільки постав чай подалі від ноутбука.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Вже поставила!",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-19",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 3,
+    "start": "20:30",
+    "durationMinutes": 45,
+    "text": "Дивлюсь кіно по ноутбуку без Ciel.",
+    "comments": [
+      {
+        "author": "ciel",
+        "text": "Що вирішила подивитися?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Не скажу. Ти б міг подивитися зі мною.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "ciel",
+        "text": "Сьогодні не виходить. Можемо обрати щось інше наступного разу.",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Обіцяєш? :з",
+        "delayMinutes": 12
+      }
+    ]
+  },
+  {
+    "id": "zizi-both-20",
+    "author": "zizi",
+    "mode": "both",
+    "weekday": 4,
+    "start": "21:15",
+    "durationMinutes": 45,
+    "text": "Хтось обіцяв сьогодні до мене прийти.",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Ти чекаєш на когось конкретного?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Так, але не буду називати ім’я.",
+        "delayMinutes": 6
+      },
+      {
+        "author": "cheshire",
+        "text": "Може, напиши й уточни, чи все в порядку?",
+        "delayMinutes": 9
+      },
+      {
+        "author": "zizi",
+        "text": "Ще трохи почекаю.",
+        "delayMinutes": 12
+      }
+    ]
+  }
+]
