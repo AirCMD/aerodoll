@@ -1,0 +1,30 @@
+{
+  "id": "hod-permanent-021",
+  "author": "hod",
+  "date": "2026-12-25T11:30:00+00:00",
+  "text": "Вирішив побути наодинці з котиком.",
+  "images": [],
+  "tags": [],
+  "likes": 0,
+  "fixedComments": true,
+  "comments": [
+    {
+      "id": "hod-permanent-021-c1",
+      "author": "labi",
+      "text": "Я можу замість котика?",
+      "date": "2026-12-25T11:42:00+00:00"
+    },
+    {
+      "id": "hod-permanent-021-c2",
+      "author": "hod",
+      "text": "Ні. Котик не ставить стільки запитань.",
+      "date": "2026-12-25T11:47:00+00:00"
+    },
+    {
+      "id": "hod-permanent-021-c3",
+      "author": "labi",
+      "text": "Ну добре.",
+      "date": "2026-12-25T11:52:00+00:00"
+    }
+  ]
+}
