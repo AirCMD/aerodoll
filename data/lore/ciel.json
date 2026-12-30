@@ -118,7 +118,43 @@
       "placeholder": "night"
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "doll": "labi",
+      "type": "friend",
+      "label": "Друг"
+    },
+    {
+      "doll": "zizi",
+      "type": "friend",
+      "label": "Близька подруга"
+    },
+    {
+      "doll": "dragon",
+      "type": "friend",
+      "label": "Друг"
+    },
+    {
+      "doll": "azure",
+      "type": "neutral",
+      "label": "Знайомий"
+    },
+    {
+      "doll": "cheshire",
+      "type": "neutral",
+      "label": "Знайома"
+    },
+    {
+      "doll": "hod",
+      "type": "friend",
+      "label": "Майже старший брат"
+    },
+    {
+      "doll": "sera",
+      "type": "neutral",
+      "label": "Знайома"
+    }
+  ],
   "room": {
     "title": "Особиста кімната",
     "description": "Деталі ще не збережено.",
