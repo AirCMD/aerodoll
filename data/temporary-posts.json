@@ -1113,5 +1113,284 @@
         "delayMinutes": 9
       }
     ]
+  },
+  {
+    "id": "unknown-glitch-01",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 0,
+    "start": "18:45",
+    "durationMinutes": 45,
+    "text": "Сьогодні чимало ляльок побачили, як Hod проводжав до таксі Sera, торкаючись її талії. То що, тимчасові побачення Sera з чоловіками закінчилися та почалися повноцінні стосунки?",
+    "comments": [
+      {
+        "author": "zizi",
+        "text": "Серйозно? А давно це було?",
+        "delayMinutes": 3
+      },
+      {
+        "author": "sera",
+        "text": "Він просто провів мене до таксі. Де ви вже встигли придумати решту?",
+        "delayMinutes": 7
+      },
+      {
+        "author": "hod",
+        "text": "Провести додому — ще не оголосити про стосунки.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "cheshire",
+        "text": "Здається, хтось любить робити висновки за чужими фотографіями.",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-02",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 1,
+    "start": "21:20",
+    "durationMinutes": 40,
+    "text": "Схоже, що Zizi та Ciel проводять разом дуже багато часу. Ось тільки повноцінних побачень за межами кімнати бракує. Ні для кого не секрет, що вони у стосунках.",
+    "comments": [
+      {
+        "author": "zizi",
+        "text": "Ну, ми справді багато часу проводимо разом :3",
+        "delayMinutes": 3
+      },
+      {
+        "author": "ciel",
+        "text": "Я ніде не оголошував, що ми пара. Не варто вирішувати це за нас.",
+        "delayMinutes": 7
+      },
+      {
+        "author": "labi",
+        "text": "Оце так. А самого Ciel спитати забули?",
+        "delayMinutes": 12
+      },
+      {
+        "author": "zizi",
+        "text": "Labi, чому ти завжди тут, коли мова про нас?",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-03",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 2,
+    "start": "20:25",
+    "durationMinutes": 40,
+    "text": "Cheshire та Sunset претендують даремно на Hod. Він занадто дорослий, попустіться, панянки!",
+    "comments": [
+      {
+        "author": "cheshire",
+        "text": "Дивно читати про власні плани від когось, хто мене навіть не знає.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "sunset",
+        "text": "Я не розумію, звідки ви взяли, що я на когось претендую >.<",
+        "delayMinutes": 7
+      },
+      {
+        "author": "hod",
+        "text": "Пані, не зважайте. Хтось дуже хоче вигадати за всіх історію.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "cheshire",
+        "text": "От і я про те.",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-04",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 3,
+    "start": "22:00",
+    "durationMinutes": 35,
+    "text": "Sunset та Zizi могли б стати найкращими подружками. Перша постійно їсть шоколад, друга пердить.",
+    "comments": [
+      {
+        "author": "sunset",
+        "text": "До шоколаду не чіпляйтеся, будь ласка >.<",
+        "delayMinutes": 3
+      },
+      {
+        "author": "zizi",
+        "text": "Це вже навіть не смішно.",
+        "delayMinutes": 7
+      },
+      {
+        "author": "labi",
+        "text": "Якось дивно ви підбираєте друзів.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "cheshire",
+        "text": "Обидві дівчини самі вирішать, з ким дружити.",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-05",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 4,
+    "start": "18:40",
+    "durationMinutes": 40,
+    "text": "Hod, припини писати нісенітниці. Ти занадто дивний! Може, все ж почнеш поводитися нормально, як адекватний хлопець??",
+    "comments": [
+      {
+        "author": "hod",
+        "text": "Ти читав мої дописи добровільно. Це вже цікаво.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "ciel",
+        "text": "Не обов’язково розуміти кожен його запис.",
+        "delayMinutes": 7
+      },
+      {
+        "author": "dragon",
+        "text": "Може, просто не читати, якщо не подобається?",
+        "delayMinutes": 12
+      },
+      {
+        "author": "hod",
+        "text": "Ні, тоді хто ж так уважно стежитиме за моїми снами?",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-06",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 5,
+    "start": "17:30",
+    "durationMinutes": 35,
+    "text": "Yuuki занадто крижана, аж бісить.",
+    "comments": [
+      {
+        "author": "yuuki",
+        "text": "Не всім комфортно у прохолоді. Це не моя проблема.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "sunset",
+        "text": "Вона просто любить холод. Навіщо так реагувати?",
+        "delayMinutes": 7
+      },
+      {
+        "author": "labi",
+        "text": "Ми з Yuuki різні, але це не причина писати такі дописи.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "yuuki",
+        "text": "Дякую. На цьому й завершимо.",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-07",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 6,
+    "start": "19:20",
+    "durationMinutes": 40,
+    "text": "Dragon та Cheshire можуть стати чудовою парочкою. Azure потрібно сховатися у кущі та не заважати цим двом.",
+    "comments": [
+      {
+        "author": "azure",
+        "text": "Може, обійдемося без кущів.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "dragon",
+        "text": "Azure — мій друг. Ніхто нікому не заважає.",
+        "delayMinutes": 7
+      },
+      {
+        "author": "cheshire",
+        "text": "Я спілкуюся з Dragon, бо мені цікаво. Не потрібно вигадувати за мене решту.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "azure",
+        "text": "От і домовилися.",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-08",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 1,
+    "start": "12:30",
+    "durationMinutes": 35,
+    "text": "Beiray, ти, може, вже обереш, з ким хочеш бути? Yuuki чи Sunset.",
+    "comments": [
+      {
+        "author": "beiray",
+        "text": "А чому я маю обирати? Мені подобається проводити час із ними обома.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "sunset",
+        "text": "Ми можемо просто дружити ☀",
+        "delayMinutes": 7
+      },
+      {
+        "author": "yuuki",
+        "text": "Ніхто не зобов’язаний робити вибір для чужої розваги.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "beiray",
+        "text": "От саме :з",
+        "delayMinutes": 18
+      }
+    ]
+  },
+  {
+    "id": "unknown-glitch-09",
+    "author": "unknown",
+    "mode": "glitch",
+    "weekday": 5,
+    "start": "22:05",
+    "durationMinutes": 40,
+    "text": "Beiray — рідний брат Labi. Чи визнає його сам Labi? Ти нікуди не дінешся від фембойчика!",
+    "comments": [
+      {
+        "author": "labi",
+        "text": "Так, він мій молодший брат. Це ніколи не було секретом.",
+        "delayMinutes": 3
+      },
+      {
+        "author": "beiray",
+        "text": "Можна просто називати мене Beiray?",
+        "delayMinutes": 7
+      },
+      {
+        "author": "sera",
+        "text": "Залиште хлопців у спокої. Не бачу тут жодної сенсації.",
+        "delayMinutes": 12
+      },
+      {
+        "author": "labi",
+        "text": "Та й не бачу причин соромитися свого брата.",
+        "delayMinutes": 18
+      }
+    ]
   }
 ]
