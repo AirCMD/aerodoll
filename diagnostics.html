@@ -75,9 +75,11 @@ async function run(){
    Promise.all((pm||[]).map(f=>check(f,v=>!v||!isId(v.id)||!isId(v.author)?'некоректний або відсутній id / author допису':'')))
   ]);
   const dolls=ds.filter(Boolean),authors=new Set(dolls.map(d=>d.id));
+  const life=await check('life.json');
+  for(const special of [life?.archivedDoll,life?.ghost])if(special&&isId(special.id))authors.add(special.id);
   await Promise.all([
    ...dolls.filter(d=>typeof d.lore==='string'&&/^lore\/[a-z0-9_-]+\.json$/i.test(d.lore)).map(d=>check(d.lore)),
-   check('world.json'),check('life.json'),check('stories.json'),
+   check('world.json'),check('stories.json'),
    check('dialogues.json'),check('temporary-posts.json',v=>validateTemporary(v,authors))
   ]);
   entries.sort((a,b)=>a.file.localeCompare(b.file));
